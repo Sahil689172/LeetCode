@@ -1,46 +1,27 @@
-
 class Solution {
     public boolean canMakeSubsequence(String s, String t) {
-
-        int n = s.length();
-        int m = t.length();
-
-        int[] left = new int[n + 1];
-        int[] right = new int[n + 1];
-        left[0] = 0;
-
-        for (int i = 0; i < n; i++) {
-            left[i + 1] = left[i];
-
-            while (left[i + 1] < m &&
-                   s.charAt(i) != t.charAt(left[i + 1])) {
-                left[i + 1]++;
-            }
-
-            if (left[i + 1] < m) {
-                left[i + 1]++;
-            } else {
-                left[i + 1] = m + 1;
-            }
+        if (s.length() > t.length()) {
+            return false;
         }
-        right[n] = m;
 
-        for (int i = n - 1; i >= 0; i--) {
-            right[i] = right[i + 1];
+        int i = 0;
+        int j = 0;
+        int m = s.length();
 
-            while (right[i] > 0 &&
-                   s.charAt(i) != t.charAt(right[i] - 1)) {
-                right[i]--;
+        for (int k = 0; k < t.length(); k++) {
+            char ch = t.charAt(k);
+
+            if (s.charAt(i) == ch) {
+                i++;
             }
 
-            if (right[i] > 0) {
-                right[i]--;
-            } else {
-                right[i] = -1;
+            i = Math.max(i, j + 1);
+
+            if (s.charAt(j) == ch) {
+                j++;
             }
-        }
-        for (int i = 0; i < n; i++) {
-            if (left[i] < right[i + 1]) {
+
+            if (i == m || j == m) {
                 return true;
             }
         }
