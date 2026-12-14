@@ -20,9 +20,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0134-gas-station](https://github.com/Sahil689172/LeetCode/tree/master/0134-gas-station) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Sahil689172/LeetCode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
+| [0643-maximum-average-subarray-i](https://github.com/Sahil689172/LeetCode/tree/master/0643-maximum-average-subarray-i) |
 ## Greedy
 |  |
 | ------- |
 | [0134-gas-station](https://github.com/Sahil689172/LeetCode/tree/master/0134-gas-station) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Sahil689172/LeetCode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
+## Sliding Window
+|  |
+| ------- |
+| [0643-maximum-average-subarray-i](https://github.com/Sahil689172/LeetCode/tree/master/0643-maximum-average-subarray-i) |
 <!---LeetCode Topics End-->
