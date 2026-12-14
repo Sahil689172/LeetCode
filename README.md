@@ -14,12 +14,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/Sahil689172/LeetCode/tree/master/0242-valid-anagram) |
+| [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Sahil689172/LeetCode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 ## Array
 |  |
 | ------- |
 | [0134-gas-station](https://github.com/Sahil689172/LeetCode/tree/master/0134-gas-station) |
+| [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Sahil689172/LeetCode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 ## Greedy
 |  |
 | ------- |
 | [0134-gas-station](https://github.com/Sahil689172/LeetCode/tree/master/0134-gas-station) |
+| [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Sahil689172/LeetCode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 <!---LeetCode Topics End-->
