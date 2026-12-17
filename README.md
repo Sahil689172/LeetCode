@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/Sahil689172/LeetCode/tree/master/0242-valid-anagram) |
+| [0844-backspace-string-compare](https://github.com/Sahil689172/LeetCode/tree/master/0844-backspace-string-compare) |
 | [1844-replace-all-digits-with-characters](https://github.com/Sahil689172/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 ## Sorting
 |  |
@@ -46,4 +47,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Sahil689172/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0713-subarray-product-less-than-k](https://github.com/Sahil689172/LeetCode/tree/master/0713-subarray-product-less-than-k) |
+## Two Pointers
+|  |
+| ------- |
+| [0844-backspace-string-compare](https://github.com/Sahil689172/LeetCode/tree/master/0844-backspace-string-compare) |
+## Stack
+|  |
+| ------- |
+| [0844-backspace-string-compare](https://github.com/Sahil689172/LeetCode/tree/master/0844-backspace-string-compare) |
+## Simulation
+|  |
+| ------- |
+| [0844-backspace-string-compare](https://github.com/Sahil689172/LeetCode/tree/master/0844-backspace-string-compare) |
 <!---LeetCode Topics End-->
