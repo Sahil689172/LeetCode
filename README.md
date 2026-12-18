@@ -14,11 +14,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/Sahil689172/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/Sahil689172/LeetCode/tree/master/0242-valid-anagram) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Sahil689172/LeetCode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 ## Array
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/Sahil689172/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0134-gas-station](https://github.com/Sahil689172/LeetCode/tree/master/0134-gas-station) |
 | [0209-minimum-size-subarray-sum](https://github.com/Sahil689172/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Sahil689172/LeetCode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
@@ -50,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/Sahil689172/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0844-backspace-string-compare](https://github.com/Sahil689172/LeetCode/tree/master/0844-backspace-string-compare) |
 ## Stack
 |  |
