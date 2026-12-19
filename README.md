@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Sahil689172/LeetCode/tree/master/0242-valid-anagram) |
 | [0844-backspace-string-compare](https://github.com/Sahil689172/LeetCode/tree/master/0844-backspace-string-compare) |
 | [1844-replace-all-digits-with-characters](https://github.com/Sahil689172/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Sahil689172/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Sorting
 |  |
 | ------- |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/Sahil689172/LeetCode/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/Sahil689172/LeetCode/tree/master/0713-subarray-product-less-than-k) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Sahil689172/LeetCode/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Sahil689172/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Greedy
 |  |
 | ------- |
@@ -54,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Sahil689172/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0844-backspace-string-compare](https://github.com/Sahil689172/LeetCode/tree/master/0844-backspace-string-compare) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Sahil689172/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Stack
 |  |
 | ------- |
