@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Sahil689172/LeetCode/tree/master/0292-nim-game) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Sahil689172/LeetCode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [3894-traffic-signal-color](https://github.com/Sahil689172/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
 |  |
@@ -126,4 +127,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sahil689172/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Bit Manipulation
+|  |
+| ------- |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Sahil689172/LeetCode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 <!---LeetCode Topics End-->
