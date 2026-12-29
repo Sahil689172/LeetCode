@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Sahil689172/LeetCode/tree/master/0020-valid-parentheses) |
 | [0242-valid-anagram](https://github.com/Sahil689172/LeetCode/tree/master/0242-valid-anagram) |
 | [0844-backspace-string-compare](https://github.com/Sahil689172/LeetCode/tree/master/0844-backspace-string-compare) |
+| [1108-defanging-an-ip-address](https://github.com/Sahil689172/LeetCode/tree/master/1108-defanging-an-ip-address) |
 | [1844-replace-all-digits-with-characters](https://github.com/Sahil689172/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Sahil689172/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sahil689172/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
