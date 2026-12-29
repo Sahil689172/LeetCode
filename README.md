@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1672-richest-customer-wealth](https://github.com/Sahil689172/LeetCode/tree/master/1672-richest-customer-wealth) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Sahil689172/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/Sahil689172/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
+| [2798-number-of-employees-who-met-the-target](https://github.com/Sahil689172/LeetCode/tree/master/2798-number-of-employees-who-met-the-target) |
 | [3842-toggle-light-bulbs](https://github.com/Sahil689172/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Greedy
 |  |
