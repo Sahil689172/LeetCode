@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/Sahil689172/LeetCode/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/Sahil689172/LeetCode/tree/master/0713-subarray-product-less-than-k) |
 | [0739-daily-temperatures](https://github.com/Sahil689172/LeetCode/tree/master/0739-daily-temperatures) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/Sahil689172/LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Sahil689172/LeetCode/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Sahil689172/LeetCode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1480-running-sum-of-1d-array](https://github.com/Sahil689172/LeetCode/tree/master/1480-running-sum-of-1d-array) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Sahil689172/LeetCode/tree/master/0292-nim-game) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/Sahil689172/LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Sahil689172/LeetCode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [3894-traffic-signal-color](https://github.com/Sahil689172/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
