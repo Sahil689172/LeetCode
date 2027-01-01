@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/Sahil689172/LeetCode/tree/master/0242-valid-anagram) |
+| [0389-find-the-difference](https://github.com/Sahil689172/LeetCode/tree/master/0389-find-the-difference) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sahil689172/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/Sahil689172/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## String
@@ -12,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/Sahil689172/LeetCode/tree/master/0020-valid-parentheses) |
 | [0242-valid-anagram](https://github.com/Sahil689172/LeetCode/tree/master/0242-valid-anagram) |
+| [0389-find-the-difference](https://github.com/Sahil689172/LeetCode/tree/master/0389-find-the-difference) |
 | [0709-to-lower-case](https://github.com/Sahil689172/LeetCode/tree/master/0709-to-lower-case) |
 | [0844-backspace-string-compare](https://github.com/Sahil689172/LeetCode/tree/master/0844-backspace-string-compare) |
 | [1108-defanging-an-ip-address](https://github.com/Sahil689172/LeetCode/tree/master/1108-defanging-an-ip-address) |
@@ -24,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Sahil689172/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/Sahil689172/LeetCode/tree/master/0242-valid-anagram) |
+| [0389-find-the-difference](https://github.com/Sahil689172/LeetCode/tree/master/0389-find-the-difference) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Sahil689172/LeetCode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sahil689172/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/Sahil689172/LeetCode/tree/master/3842-toggle-light-bulbs) |
@@ -138,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/Sahil689172/LeetCode/tree/master/0191-number-of-1-bits) |
+| [0389-find-the-difference](https://github.com/Sahil689172/LeetCode/tree/master/0389-find-the-difference) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Sahil689172/LeetCode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Divide and Conquer
 |  |
